@@ -2,7 +2,7 @@
 
 Engineer and researcher working on **databases**, **data movement**, **Change-Data-Capture (CDC)**, and **distributed systems**. Previously platform engineering at Netflix, where I created [**DBLog**](https://netflixtechblog.com/dblog-a-generic-change-data-capture-framework-69351fb9099b) — the watermark-based incremental snapshot algorithm adopted by [Debezium](https://debezium.io/blog/2021/10/07/incremental-snapshots/) and [Apache Flink CDC](https://nightlies.apache.org/flink/flink-cdc-docs-stable/docs/connectors/flink-sources/mysql-cdc/).
 
-**[aandreakis.com](https://aandreakis.com/)** · **[arXiv](https://arxiv.org/a/andreakis_a_1.html)** · **[LinkedIn](https://www.linkedin.com/in/andreas-andreakis/)** · **[X](https://x.com/andreas0x)** · **[RSS](https://aandreakis.com/posts_feed)** · **[llms.txt](https://aandreakis.com/llms.txt)**
+**[aandreakis.com](https://aandreakis.com/)** · **[arXiv](https://arxiv.org/a/andreakis_a_1.html)** · **[Bluesky](https://bsky.app/profile/aandreakis.com)** · **[LinkedIn](https://www.linkedin.com/in/andreas-andreakis/)** · **[X](https://x.com/andreas0x)** · **[RSS](https://aandreakis.com/posts_feed)** · **[llms.txt](https://aandreakis.com/llms.txt)**
 
 ---
 
