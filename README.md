@@ -22,7 +22,7 @@ Engineer and researcher working on **databases**, **data movement**, **Change-Da
 | 2026 | [Generalized DBLog: A Verified Contract for Interleaving Database Rows with a Change Log](https://arxiv.org/abs/2609.08160) | [`generalized-dblog-paper`](https://github.com/aandreakis/generalized-dblog-paper) |
 | 2026 | [Machine-Checked Dual-Write Recovery from a Commit Log](https://arxiv.org/abs/2608.00501) | [`dual-write-recovery-paper`](https://github.com/aandreakis/dual-write-recovery-paper) |
 | 2026 | [A Theoretical Study of DBLog: Certified Virtual Cuts for a Snapshot-Equivalent Replay of Live Databases](https://arxiv.org/abs/2605.31475) | [`dblog-theory-virtual-cuts-paper`](https://github.com/aandreakis/dblog-theory-virtual-cuts-paper) |
-| 2020 | [DBLog: A Watermark Based Change-Data-Capture Framework](https://arxiv.org/abs/2010.12597) | [`dblog-impl`](https://github.com/aandreakis/dblog-impl) · [Overview](https://aandreakis.com/dblog-impl) |
+| 2020 | [DBLog: A Watermark Based Change-Data-Capture Framework](https://arxiv.org/abs/2010.12597) | [`dblog-impl`](https://github.com/aandreakis/dblog-impl) · [Overview](https://aandreakis.com/dblog-impl) · [Hydroscope TUI](https://aandreakis.com/dblog-impl/ops/tap-tui/docs) |
 
 #### Talks
 
